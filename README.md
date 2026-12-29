@@ -25,3 +25,4 @@ git push -u origin main
 
 GitHub Pages yoqish uchun: **Settings → Pages → Source: Deploy from a branch (`main` / `/ (root)`)**.
 # Anime-bot
+# Anime-bot
