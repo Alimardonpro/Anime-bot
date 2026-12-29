@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alimardon — Shaxsiy Portfolio</title>
+  <meta name="description" content="GitHub va GitHub Pages uchun oddiy, zamonaviy va moslashuvchan veb-sayt namunasi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="logo">Alimardon<span>.dev</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Haqida</a></li>
+        <li><a href="#projects">Loyihalar</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni almashtirish" title="Yorug'/Qorong'i rejim">
+          <span class="theme-icon" id="themeIcon">☀️</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="badge">✨ GitHub Pages uchun tayyor namuna</div>
+      <h1>Salom, men <span class="gradient-text">Zamonaviy Veb</span> yaratuvchisiman</h1>
+      <p class="hero-subtitle">
+        Bu HTML, CSS va JavaScript yordamida yozilgan oddiy, tezkor va barcha ekranlarga
+        moslashuvchan veb-sayt shabloni. Uni bemalol GitHub'ga yuklab sinab ko'rishingiz mumkin.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">Loyihalarni ko'rish</a>
+        <a href="#contact" class="btn btn-secondary">Bog'lanish</a>
+      </div>
+    </section>
+
+    <!-- About / Skills -->
+    <section class="section container" id="about">
+      <div class="section-header">
+        <h2>Nimalar qo'shilgan?</h2>
+        <p>Hech qanday qo'shimcha kutubxonalarsiz, toza va tushunarli kod.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Tez va yengil</h3>
+          <p>Toza HTML, CSS va Vanilla JS — qo'shimcha build yoki server talab qilmaydi.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📱</div>
+          <h3>Moslashuvchan dizayn</h3>
+          <p>Telefon, planshet va kompyuter ekranlarida chiroyli va qulay ko'rinadi.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🌓</div>
+          <h3>Qorong'i va yorug' rejim</h3>
+          <p>Tanlangan rejim brauzerda saqlanib qoladi va bir bosishda almashadi.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section container" id="projects">
+      <div class="section-header">
+        <h2>Namuna Loyihalar</h2>
+        <p>Bu yerga o'zingizning GitHub loyihalaringizni joylashtirishingiz mumkin.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-tag">Web App</div>
+          <h3>Portfolio Veb-sayt</h3>
+          <p>Shaxsiy ma'lumotlar va loyihalarni taqdim etish uchun zamonaviy sahifa.</p>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+            GitHub'da ko'rish →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tag">Telegram Bot</div>
+          <h3>Anime Qidiruv Boti</h3>
+          <p>Foydalanuvchilarga anime ma'lumotlari va yangiliklarini topib beruvchi bot.</p>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+            GitHub'da ko'rish →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tag">UI Design</div>
+          <h3>Minimalist Dashboard</h3>
+          <p>Statistika va kundalik vazifalarni kuzatish uchun sodda boshqaruv paneli.</p>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+            GitHub'da ko'rish →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="contact-box">
+        <div class="section-header">
+          <h2>Bog'lanish</h2>
+          <p>Savol yoki taklifingiz bo'lsa, quyidagi forma orqali xabar qoldiring.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Ismingiz</label>
+              <input type="text" id="name" name="name" placeholder="Ismingizni kiriting" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Xabar</label>
+            <textarea id="message" name="message" rows="4" placeholder="Xabaringizni yozing..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Xabarni yuborish</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Alimardon. GitHub uchun namuna veb-sayt.</p>
+      <a href="#top" class="back-to-top">Yuqoriga ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
